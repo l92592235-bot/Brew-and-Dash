@@ -1,0 +1,6 @@
+{
+  "name": "Brew & Dash — Branded Mini-Game",
+  "description": "A fast-paced 30-second side-scrolling platformer mini-game ad with dynamic brand name, promo code, and theme color support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
